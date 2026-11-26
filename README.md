@@ -7,7 +7,7 @@
 
 ## Sobre mí
 
-Soy estudiante del último año de Ingeniería de Sistemas Computacionales en la UPN. Me interesa desarrollar aplicaciones que simplifiquen procesos y aprovechen los datos para tomar decisiones.
+Estudiante del último año de Ingeniería de Sistemas Computacionales en la Universidad Privada del Norte, con conocimientos en programación, desarrollo web y bases de datos. Me interesa resolver problemas y mejorar procesos con tecnología. Busco aportar al equipo con responsabilidad, comunicación clara y disposición para aprender.
 
 ---
 
