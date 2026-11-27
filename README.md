@@ -1,48 +1,73 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Luis Angel Salinas Bardales · Desarrollo web y bases de datos · Universidad Privada del Norte">
+  <img src="assets/header.svg" width="100%" alt="Luis Angel Salinas Bardales · Programador · Desarrollador web · Bases de datos · Universidad Privada del Norte">
 </p>
 
 <p align="center">
   <a href="#sobre-mí">Sobre mí</a> &nbsp;·&nbsp;
-  <a href="#proyecto-destacado">Proyecto destacado</a> &nbsp;·&nbsp;
-  <a href="#tecnologías">Tecnologías</a> &nbsp;·&nbsp;
+  <a href="#proyectos">Proyectos</a> &nbsp;·&nbsp;
+  <a href="#capacidades-técnicas">Capacidades técnicas</a> &nbsp;·&nbsp;
+  <a href="#formación-y-certificaciones">Formación</a> &nbsp;·&nbsp;
   <a href="#contacto">Contacto</a>
 </p>
 
 ## Sobre mí
 
-Estudiante del último año de Ingeniería de Sistemas Computacionales en la Universidad Privada del Norte, con conocimientos en programación, desarrollo web y bases de datos. Me interesa resolver problemas y mejorar procesos con tecnología. Busco aportar al equipo con responsabilidad, comunicación clara y disposición para aprender.
+Soy estudiante del último año de **Ingeniería de Sistemas Computacionales** en la **Universidad Privada del Norte**, con conocimientos en programación, desarrollo web y bases de datos. Me interesa resolver problemas y mejorar procesos con tecnología, desde la organización de la información hasta la construcción de aplicaciones.
 
-## Proyecto destacado
+Busco aportar al equipo con responsabilidad, comunicación clara y disposición para aprender. Mis intereses incluyen el **desarrollo de software, el análisis de datos y la tecnología**.
 
-<a href="https://github.com/luiangelsb26/librerias-el-agustino">
-  <img src="https://raw.githubusercontent.com/luiangelsb26/librerias-el-agustino/main/docs/assets/cover.svg" width="100%" alt="Librerías de El Agustino · Plataforma de gestión comercial y seguimiento mensual">
-</a>
+## Proyectos
 
-Desarrollé una plataforma para gestionar **inventario, ventas y compras** de librerías familiares de El Agustino. Cada negocio cuenta con sus propios usuarios y datos; el seguimiento mensual convierte sus registros en gráficos y resultados que se actualizan automáticamente.
+Dos proyectos orientados a la gestión de negocios. Selecciona una carpeta para explorar su código y documentación.
 
-- **Gestión diaria:** productos, existencias, operaciones y permisos por rol.
-- **Evolución del negocio:** indicadores mensuales, tendencias y pronóstico de demanda.
-- **Seguimiento separado:** el observador consulta únicamente indicadores autorizados y publicados por cada librería.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/luiangelsb26/librerias-el-agustino"><img src="assets/proyecto-librerias.svg" width="100%" alt="Carpeta: Librerías de El Agustino"></a>
+      <p>Plataforma para gestionar <strong>inventario, ventas y compras</strong> de librerías familiares, con usuarios por negocio e indicadores de seguimiento mensual.</p>
+      <p><a href="https://github.com/luiangelsb26/librerias-el-agustino">Ver proyecto y documentación</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/luiangelsb26/Proyecto_Sistema_Decision_Gerenciales_IA"><img src="assets/proyecto-mypes.svg" width="100%" alt="Carpeta: Sistema de Decisión Gerencial para MYPES"></a>
+      <p>Sistema para <strong>evaluar la gestión de las MYPES</strong> mediante 30 preguntas en seis dimensiones, calcular puntajes y consultar recomendaciones por reglas y reportes.</p>
+      <p><a href="https://github.com/luiangelsb26/Proyecto_Sistema_Decision_Gerenciales_IA">Ver proyecto y documentación</a></p>
+    </td>
+  </tr>
+</table>
 
-<p>
-  <a href="https://librerias-el-agustino-production.up.railway.app/"><img alt="Abrir aplicación" src="https://img.shields.io/badge/Abrir_aplicación-6E50B9?style=for-the-badge&amp;logo=railway&amp;logoColor=white"></a>
-  <a href="https://github.com/luiangelsb26/librerias-el-agustino"><img alt="Ver código" src="https://img.shields.io/badge/Ver_código-18263D?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-</p>
+| Proyecto | Enfoque | Tecnologías principales |
+| :--- | :--- | :--- |
+| [Librerías de El Agustino](https://github.com/luiangelsb26/librerias-el-agustino) | Gestión comercial y seguimiento de negocios | Next.js · Python · PostgreSQL |
+| [Sistema de Decisión Gerencial](https://github.com/luiangelsb26/Proyecto_Sistema_Decision_Gerenciales_IA) | Evaluación empresarial y recomendaciones | Java · Jakarta · JSP · MySQL |
 
-[Arquitectura y funcionamiento](https://github.com/luiangelsb26/librerias-el-agustino#tecnologías-y-arquitectura) · [Instalación local](https://github.com/luiangelsb26/librerias-el-agustino#ejecución-local) · [Verificaciones](https://github.com/luiangelsb26/librerias-el-agustino/blob/main/docs/VERIFICACION.md)
+## Capacidades técnicas
 
-## Tecnologías
-
-| Área | Herramientas utilizadas |
+| Área | Conocimientos y herramientas |
 | :--- | :--- |
-| **Interfaz web** | Next.js · React · Angular |
-| **API y desarrollo** | Python · Starlette |
-| **Bases de datos** | PostgreSQL · Supabase · SQLite · SQL |
-| **Análisis de datos** | Pandas · NumPy · scikit-learn |
-| **Despliegue y colaboración** | Docker · Railway · GitHub |
+| **Programación** | Python · Java · C# · HTML |
+| **Desarrollo web** | Next.js · Angular |
+| **Bases de datos** | SQL · PostgreSQL · SQLite |
+| **Plataformas y colaboración** | GitHub · Supabase · Railway |
+| **Ofimática** | Word · Excel · PowerPoint |
 
-**Conocimientos complementarios:** Java · C# · HTML.
+**Habilidades:** comunicación clara, trabajo en equipo, análisis de procesos, resolución de problemas, responsabilidad, proactividad y aprendizaje continuo.
+
+## Formación y certificaciones
+
+**Ingeniería de Sistemas Computacionales — Universidad Privada del Norte**  
+10.º ciclo · 2022 – En curso · Miembro del tercio superior.
+
+| Certificación | Fecha |
+| :--- | :--- |
+| CCNA: Fundamentos de Conmutación, Enrutamiento y Redes Inalámbricas | Noviembre de 2026 |
+| Linux Essentials | Noviembre de 2025 |
+| CCNA: Introducción a las redes | Julio de 2025 |
+| Java Programming - English | Julio de 2025 |
+| Scrum Fundamentals Certified (SFC) | Junio de 2025 |
+| Get Connected | Junio de 2024 |
+
+**Idiomas:** español nativo · inglés básico.  
+**Disponibilidad:** inmediata · modalidad presencial o remota.
 
 ## Contacto
 
@@ -50,4 +75,4 @@ Desarrollé una plataforma para gestionar **inventario, ventas y compras** de li
 
 ---
 
-<p align="center"><sub>Desarrollo web y datos aplicados a la gestión de negocios.</sub></p>
+<p align="center"><sub>Programación · Desarrollo web · Bases de datos<br>Análisis · Soluciones · Resultados</sub></p>

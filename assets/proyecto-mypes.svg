@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="250" viewBox="0 0 620 250" role="img" aria-labelledby="title desc">
+<title id="title">Decisión · MYPES</title><desc id="desc">Evaluación y apoyo a decisiones gerenciales. Java · Jakarta · JSP · MySQL</desc>
+<path d="M1 43Q1 24 20 24H207L231 48H600Q619 48 619 67V230Q619 249 600 249H20Q1 249 1 230Z" fill="#121e33" stroke="#35465f"/>
+<path d="M20 24H207L231 48H20" fill="#68d9ca" fill-opacity=".22"/>
+<g transform="translate(32 79)" fill="none" stroke="#68d9ca" stroke-width="2.5"><path d="M0 7V2h17l6 6h27v32H0Z"/><path d="M0 14h50"/></g>
+<text x="102" y="107" fill="#f3f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="700">Decisión · MYPES</text>
+<text x="32" y="157" fill="#c1ccdc" font-family="Segoe UI,Arial,sans-serif" font-size="18">Evaluación y apoyo a decisiones gerenciales</text>
+<text x="32" y="204" fill="#68d9ca" font-family="Segoe UI,Arial,sans-serif" font-size="17">Java · Jakarta · JSP · MySQL</text>
+</svg>

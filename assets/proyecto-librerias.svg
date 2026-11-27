@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="250" viewBox="0 0 620 250" role="img" aria-labelledby="title desc">
+<title id="title">Librerías de El Agustino</title><desc id="desc">Gestión comercial y seguimiento mensual. Next.js · Python · PostgreSQL</desc>
+<path d="M1 43Q1 24 20 24H207L231 48H600Q619 48 619 67V230Q619 249 600 249H20Q1 249 1 230Z" fill="#121e33" stroke="#35465f"/>
+<path d="M20 24H207L231 48H20" fill="#bba4ff" fill-opacity=".22"/>
+<g transform="translate(32 79)" fill="none" stroke="#bba4ff" stroke-width="2.5"><path d="M0 7V2h17l6 6h27v32H0Z"/><path d="M0 14h50"/></g>
+<text x="102" y="107" fill="#f3f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="700">Librerías de El Agustino</text>
+<text x="32" y="157" fill="#c1ccdc" font-family="Segoe UI,Arial,sans-serif" font-size="18">Gestión comercial y seguimiento mensual</text>
+<text x="32" y="204" fill="#bba4ff" font-family="Segoe UI,Arial,sans-serif" font-size="17">Next.js · Python · PostgreSQL</text>
+</svg>
