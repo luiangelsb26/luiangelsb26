@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Luis Angel Salinas Bardales · Programador · Desarrollador web · Bases de datos · Universidad Privada del Norte">
+  <img src="assets/header.svg?v=2" width="100%" alt="Luis Angel Salinas Bardales · Programador · Desarrollador web · Bases de datos · Universidad Privada del Norte">
 </p>
 
 <p align="center">
