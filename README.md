@@ -18,27 +18,24 @@ Busco aportar al equipo con responsabilidad, comunicación clara y disposición 
 
 ## Proyectos
 
-Dos proyectos orientados a la gestión de negocios. Selecciona una carpeta para explorar su código y documentación.
+Sistema web desarrollado para la gestión comercial de la Librería Bazar Humbertito.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/luiangelsb26/librerias-el-agustino"><img src="assets/proyecto-librerias.svg" width="100%" alt="Carpeta: Librerías de El Agustino"></a>
-      <p>Plataforma para gestionar <strong>inventario, ventas y compras</strong> de librerías familiares, con usuarios por negocio e indicadores de seguimiento mensual.</p>
-      <p><a href="https://github.com/luiangelsb26/librerias-el-agustino">Ver proyecto y documentación</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/luiangelsb26/Proyecto_Sistema_Decision_Gerenciales_IA"><img src="assets/proyecto-mypes.svg" width="100%" alt="Carpeta: Sistema de Decisión Gerencial para MYPES"></a>
-      <p>Sistema para <strong>evaluar la gestión de las MYPES</strong> mediante 30 preguntas en seis dimensiones, calcular puntajes y consultar recomendaciones por reglas y reportes.</p>
-      <p><a href="https://github.com/luiangelsb26/Proyecto_Sistema_Decision_Gerenciales_IA">Ver proyecto y documentación</a></p>
+    <td valign="top">
+      <a href="https://github.com/luiangelsb26/librer-a-bazar-humbertito"><img src="assets/proyecto-librerias.svg" width="620" alt="Carpeta: Librería Bazar Humbertito"></a>
+      <p>Sistema para gestionar <strong>productos, inventario, ventas y compras</strong>, con acceso por roles, tablero gerencial y pronóstico de demanda para apoyar las decisiones del negocio.</p>
+      <p><strong>Frontend:</strong> Next.js y Angular en el módulo de inventario.<br>
+      <strong>Backend:</strong> API en Python con Starlette y pronóstico con scikit-learn.<br>
+      <strong>Datos y despliegue:</strong> PostgreSQL en Supabase, Git y GitHub para el control de versiones, Docker y Railway para el alojamiento.</p>
+      <p><a href="https://github.com/luiangelsb26/librer-a-bazar-humbertito">Ver proyecto y documentación</a></p>
     </td>
   </tr>
 </table>
 
 | Proyecto | Enfoque | Tecnologías principales |
 | :--- | :--- | :--- |
-| [Librerías de El Agustino](https://github.com/luiangelsb26/librerias-el-agustino) | Gestión comercial y seguimiento de negocios | Next.js · Python · PostgreSQL |
-| [Sistema de Decisión Gerencial](https://github.com/luiangelsb26/Proyecto_Sistema_Decision_Gerenciales_IA) | Evaluación empresarial y recomendaciones | Java · Jakarta · JSP · MySQL |
+| [Librería Bazar Humbertito](https://github.com/luiangelsb26/librer-a-bazar-humbertito) | Gestión comercial, análisis y pronóstico de demanda | Next.js · Angular · Python · PostgreSQL |
 
 ## Capacidades técnicas
 
