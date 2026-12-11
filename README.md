@@ -18,24 +18,18 @@ Busco aportar al equipo con responsabilidad, comunicación clara y disposición 
 
 ## Proyectos
 
-Sistema web desarrollado para la gestión comercial de la Librería Bazar Humbertito.
+### Librería Bazar Humbertito
 
-<table>
-  <tr>
-    <td valign="top">
-      <a href="https://github.com/luiangelsb26/librer-a-bazar-humbertito"><img src="assets/proyecto-librerias.svg" width="620" alt="Carpeta: Librería Bazar Humbertito"></a>
-      <p>Sistema para gestionar <strong>productos, inventario, ventas y compras</strong>, con acceso por roles, tablero gerencial y pronóstico de demanda para apoyar las decisiones del negocio.</p>
-      <p><strong>Frontend:</strong> Next.js y Angular en el módulo de inventario.<br>
-      <strong>Backend:</strong> API en Python con Starlette y pronóstico con scikit-learn.<br>
-      <strong>Datos y despliegue:</strong> PostgreSQL en Supabase, Git y GitHub para el control de versiones, Docker y Railway para el alojamiento.</p>
-      <p><a href="https://github.com/luiangelsb26/librer-a-bazar-humbertito">Ver proyecto y documentación</a></p>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/luiangelsb26/librer-a-bazar-humbertito"><img src="assets/proyecto-librerias.svg" width="100%" alt="Librería Bazar Humbertito: sistema de gestión comercial y pronóstico de demanda"></a>
 
-| Proyecto | Enfoque | Tecnologías principales |
-| :--- | :--- | :--- |
-| [Librería Bazar Humbertito](https://github.com/luiangelsb26/librer-a-bazar-humbertito) | Gestión comercial, análisis y pronóstico de demanda | Next.js · Angular · Python · PostgreSQL |
+Sistema web para gestionar **productos, inventario, compras y ventas**, con acceso por roles y herramientas para apoyar las decisiones del negocio.
+
+- **Operaciones:** control de inventario, compras, ventas e historial de movimientos.
+- **Análisis:** indicadores y pronóstico de demanda para apoyar la reposición.
+- **Tecnologías:** Next.js, Angular, Python, Starlette, PostgreSQL y scikit-learn.
+- **Despliegue:** Docker y Railway.
+
+[Explorar el repositorio y la documentación](https://github.com/luiangelsb26/librer-a-bazar-humbertito)
 
 ## Capacidades técnicas
 
