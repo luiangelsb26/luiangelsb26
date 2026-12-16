@@ -1,112 +1,84 @@
 <div align="center">
-
-<img src="assets/perfil-profesional.svg" alt="Luis Angel Salinas Bardales · Programador · Desarrollador web · Bases de datos" width="100%" />
-
+  <img src="assets/profile-desktop.svg" width="100%" alt="Escritorio Linux con el perfil profesional de Luis Angel Salinas Bardales, Desarrollador Full Stack" />
 </div>
-
-<table align="center">
-<tr>
-<td>
-
-### 🖥️ `luiangelsb26` — perfil
-
-`INICIO`　 [`SOBRE MÍ`](#-sobre-mí)　 [`PROYECTOS`](#-proyectos)　 [`STACK`](#-stack)　 [`FORMACIÓN`](#-formación)　 [`CONTACTO`](#-contacto)
-
-</td>
-</tr>
-</table>
 
 <div align="center">
 
-## Hola, soy Luis Angel Salinas Bardales
-
-### Estudiante de Ingeniería de Sistemas Computacionales · Desarrollador web
-
-**Programación · Desarrollo web · Bases de datos**
-
-[LinkedIn](https://www.linkedin.com/in/salinasbardalesluisangel/)　·　[Librería Bazar Humbertito](https://github.com/luiangelsb26/librer-a-bazar-humbertito)　·　[Escríbeme](mailto:luiangelsb.26@gmail.com)
+`⌂ INICIO`　·　[`👨‍💻 SOBRE MÍ`](#-aboutmd)　·　[`▣ PROYECTO`](#-projects)　·　[`⌘ STACK`](#-stackyml)　·　[`✉ CONTACTO`](#-contactts)
 
 </div>
-
----
 
 <table>
 <tr>
-<td width="50%">
+<td width="58%">
 
-## 👨‍💻 Sobre mí
+### `~/about.md`
 
-Estudio Ingeniería de Sistemas Computacionales en la Universidad Privada del Norte. Me gusta resolver problemas y mejorar procesos con tecnología, desde organizar información hasta construir aplicaciones.
+Soy estudiante de **Ingeniería de Sistemas Computacionales** en la Universidad Privada del Norte. Me gusta convertir necesidades reales en aplicaciones web útiles y sistemas de gestión claros.
 
-Actualmente curso el **10.º ciclo** y formo parte del **tercio superior**. Me interesan el desarrollo de software, el análisis de datos y la tecnología.
+Actualmente curso el **10.º ciclo** y pertenezco al **tercio superior**. Tengo experiencia práctica en desarrollo web, bases de datos y soporte de sistemas.
 
 </td>
-<td width="50%">
+<td width="42%">
 
-## 🧭 En este perfil
+### `~/experience.log`
 
-```text
-usuario       luiangelsb26
-ubicación     Lima, Perú
-estudios      Ingeniería de Sistemas
-enfoque       Software · Web · Datos
-idiomas       Español · Inglés básico
-disponibilidad Inmediata
-```
+**Practicante profesional de Sistemas**  
+Grupo SBF Perú · 2025 · 320 horas
+
+- Desarrollé y actualicé desde cero la web corporativa según las necesidades del área comercial.
+- Apoyé la gestión de datos de facturación, clientes y productos.
+- Colaboré en la implementación de sistemas y organización de equipos.
 
 </td>
 </tr>
 </table>
 
-## 🚀 Proyectos
+## `▣ projects/`
 
 ### 📚 Librería Bazar Humbertito
 
-Sistema web para gestionar una librería y bazar: productos, inventario, compras y ventas, con acceso por roles y herramientas de análisis para apoyar decisiones del negocio.
+<a href="https://github.com/luiangelsb26/librer-a-bazar-humbertito"><img src="assets/proyecto-librerias.svg" width="100%" alt="Librería Bazar Humbertito — sistema de gestión comercial" /></a>
 
-| Módulo | Qué permite hacer |
-|---|---|
-| Operaciones | Controlar inventario, compras, ventas e historial de movimientos |
-| Análisis | Consultar indicadores y pronóstico de demanda para apoyar la reposición |
-| Tecnologías | Next.js · Angular · Python · Starlette · PostgreSQL · scikit-learn |
-| Despliegue | Docker · Railway |
+Sistema de gestión comercial para centralizar productos, inventario, compras y ventas, con acceso por roles, tablero gerencial y pronóstico de demanda.
 
-<div align="center">
-
-[⌂ Abrir repositorio y documentación](https://github.com/luiangelsb26/librer-a-bazar-humbertito)
-
-</div>
-
-## 🧰 Stack
+| ÁREA | APORTE |
+|:---|:---|
+| Aplicación | Frontend con Next.js y módulo de inventario en Angular |
+| Servicios | Backend desarrollado con Python y Starlette |
+| Datos y análisis | PostgreSQL en Supabase · scikit-learn para pronóstico |
+| Entrega | Git · GitHub · Docker · Railway |
 
 <div align="center">
 
-| PROGRAMACIÓN | DESARROLLO WEB | BASES DE DATOS | PLATAFORMAS |
-|:---:|:---:|:---:|:---:|
-| Python · Java · C# · HTML | Next.js · Angular | SQL · PostgreSQL · SQLite | GitHub · Supabase · Railway |
+[↗ EXPLORAR PROYECTO Y DOCUMENTACIÓN](https://github.com/luiangelsb26/librer-a-bazar-humbertito)
 
 </div>
 
-**Otras herramientas:** Word · Excel · PowerPoint  
-**Fortalezas:** comunicación clara · trabajo en equipo · análisis de procesos · resolución de problemas · aprendizaje continuo
+## `⌘ stack.yml`
 
-## 🎓 Formación
+<table>
+<tr><td><b>FRONTEND</b></td><td>Next.js · Angular · HTML</td><td><b>BACKEND</b></td><td>Python · Starlette · Java · C#</td></tr>
+<tr><td><b>DATOS</b></td><td>PostgreSQL · SQLite · SQL</td><td><b>HERRAMIENTAS</b></td><td>GitHub · Supabase · Docker · Railway</td></tr>
+</table>
+
+## `▤ formación.log`
 
 **Ingeniería de Sistemas Computacionales** · Universidad Privada del Norte  
-2022–actualidad · 10.º ciclo · Miembro del tercio superior
+2022–actualidad · 10.º ciclo · Tercio superior
 
-**Certificaciones**
+`2026` CCNA: Fundamentos de Conmutación, Enrutamiento y Redes Inalámbricas  
+`2025` Linux Essentials · CCNA: Introducción a las redes · Java Programming · Scrum Fundamentals Certified  
+`2024` Get Connected
 
-`2026` CCNA: Fundamentos de Conmutación, Enrutamiento y Redes Inalámbricas · `2025` Linux Essentials · CCNA: Introducción a las redes · Java Programming - English · Scrum Fundamentals Certified · `2024` Get Connected
+## `✉ contact.ts`
 
-## 📬 Contacto
-
-📍 Lima, Perú · disponible para oportunidades presenciales o remotas
+📍 Lima, Perú · Español nativo · Inglés básico · Disponibilidad inmediata
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/salinasbardalesluisangel/)　·　[Correo](mailto:luiangelsb.26@gmail.com)　·　[GitHub](https://github.com/luiangelsb26)
+[LINKEDIN](https://www.linkedin.com/in/salinasbardalesluisangel/)　·　[EMAIL](mailto:luiangelsb.26@gmail.com)　·　[GITHUB](https://github.com/luiangelsb26)
 
-**Análisis · Soluciones · Resultados**
+`FULL STACK · APLICACIONES WEB · SISTEMAS DE GESTIÓN`
 
 </div>
