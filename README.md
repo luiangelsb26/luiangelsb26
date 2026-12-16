@@ -1,69 +1,112 @@
-<p align="center">
-  <img src="assets/perfil-profesional.svg" width="100%" alt="Luis Angel Salinas Bardales · Programador · Desarrollador web · Bases de datos · Universidad Privada del Norte">
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="#sobre-mí">Sobre mí</a> &nbsp;·&nbsp;
-  <a href="#proyectos">Proyectos</a> &nbsp;·&nbsp;
-  <a href="#capacidades-técnicas">Capacidades técnicas</a> &nbsp;·&nbsp;
-  <a href="#formación-y-certificaciones">Formación</a> &nbsp;·&nbsp;
-  <a href="#contacto">Contacto</a>
-</p>
+<img src="assets/perfil-profesional.svg" alt="Luis Angel Salinas Bardales · Programador · Desarrollador web · Bases de datos" width="100%" />
 
-## Sobre mí
+</div>
 
-Soy estudiante del último año de **Ingeniería de Sistemas Computacionales** en la **Universidad Privada del Norte**, con conocimientos en programación, desarrollo web y bases de datos. Me interesa resolver problemas y mejorar procesos con tecnología, desde la organización de la información hasta la construcción de aplicaciones.
+<table align="center">
+<tr>
+<td>
 
-Busco aportar al equipo con responsabilidad, comunicación clara y disposición para aprender. Mis intereses incluyen el **desarrollo de software, el análisis de datos y la tecnología**.
+### 🖥️ `luiangelsb26` — perfil
 
-## Proyectos
+`INICIO`　 [`SOBRE MÍ`](#-sobre-mí)　 [`PROYECTOS`](#-proyectos)　 [`STACK`](#-stack)　 [`FORMACIÓN`](#-formación)　 [`CONTACTO`](#-contacto)
 
-### Librería Bazar Humbertito
+</td>
+</tr>
+</table>
 
-<a href="https://github.com/luiangelsb26/librer-a-bazar-humbertito"><img src="assets/proyecto-librerias.svg" width="100%" alt="Librería Bazar Humbertito: sistema de gestión comercial y pronóstico de demanda"></a>
+<div align="center">
 
-Sistema web para gestionar **productos, inventario, compras y ventas**, con acceso por roles y herramientas para apoyar las decisiones del negocio.
+## Hola, soy Luis Angel Salinas Bardales
 
-- **Operaciones:** control de inventario, compras, ventas e historial de movimientos.
-- **Análisis:** indicadores y pronóstico de demanda para apoyar la reposición.
-- **Tecnologías:** Next.js, Angular, Python, Starlette, PostgreSQL y scikit-learn.
-- **Despliegue:** Docker y Railway.
+### Estudiante de Ingeniería de Sistemas Computacionales · Desarrollador web
 
-[Explorar el repositorio y la documentación](https://github.com/luiangelsb26/librer-a-bazar-humbertito)
+**Programación · Desarrollo web · Bases de datos**
 
-## Capacidades técnicas
+[LinkedIn](https://www.linkedin.com/in/salinasbardalesluisangel/)　·　[Librería Bazar Humbertito](https://github.com/luiangelsb26/librer-a-bazar-humbertito)　·　[Escríbeme](mailto:luiangelsb.26@gmail.com)
 
-| Área | Conocimientos y herramientas |
-| :--- | :--- |
-| **Programación** | Python · Java · C# · HTML |
-| **Desarrollo web** | Next.js · Angular |
-| **Bases de datos** | SQL · PostgreSQL · SQLite |
-| **Plataformas y colaboración** | GitHub · Supabase · Railway |
-| **Ofimática** | Word · Excel · PowerPoint |
-
-**Habilidades:** comunicación clara, trabajo en equipo, análisis de procesos, resolución de problemas, responsabilidad, proactividad y aprendizaje continuo.
-
-## Formación y certificaciones
-
-**Ingeniería de Sistemas Computacionales — Universidad Privada del Norte**  
-10.º ciclo · 2022 – En curso · Miembro del tercio superior.
-
-| Certificación | Fecha |
-| :--- | :--- |
-| CCNA: Fundamentos de Conmutación, Enrutamiento y Redes Inalámbricas | Noviembre de 2026 |
-| Linux Essentials | Noviembre de 2025 |
-| CCNA: Introducción a las redes | Julio de 2025 |
-| Java Programming - English | Julio de 2025 |
-| Scrum Fundamentals Certified (SFC) | Junio de 2025 |
-| Get Connected | Junio de 2024 |
-
-**Idiomas:** español nativo · inglés básico.  
-**Disponibilidad:** inmediata · modalidad presencial o remota.
-
-## Contacto
-
-[LinkedIn · Luis Angel Salinas Bardales](https://www.linkedin.com/in/salinasbardalesluisangel/) &nbsp;·&nbsp; [GitHub · luiangelsb26](https://github.com/luiangelsb26)
+</div>
 
 ---
 
-<p align="center"><sub>Programación · Desarrollo web · Bases de datos<br>Análisis · Soluciones · Resultados</sub></p>
+<table>
+<tr>
+<td width="50%">
+
+## 👨‍💻 Sobre mí
+
+Estudio Ingeniería de Sistemas Computacionales en la Universidad Privada del Norte. Me gusta resolver problemas y mejorar procesos con tecnología, desde organizar información hasta construir aplicaciones.
+
+Actualmente curso el **10.º ciclo** y formo parte del **tercio superior**. Me interesan el desarrollo de software, el análisis de datos y la tecnología.
+
+</td>
+<td width="50%">
+
+## 🧭 En este perfil
+
+```text
+usuario       luiangelsb26
+ubicación     Lima, Perú
+estudios      Ingeniería de Sistemas
+enfoque       Software · Web · Datos
+idiomas       Español · Inglés básico
+disponibilidad Inmediata
+```
+
+</td>
+</tr>
+</table>
+
+## 🚀 Proyectos
+
+### 📚 Librería Bazar Humbertito
+
+Sistema web para gestionar una librería y bazar: productos, inventario, compras y ventas, con acceso por roles y herramientas de análisis para apoyar decisiones del negocio.
+
+| Módulo | Qué permite hacer |
+|---|---|
+| Operaciones | Controlar inventario, compras, ventas e historial de movimientos |
+| Análisis | Consultar indicadores y pronóstico de demanda para apoyar la reposición |
+| Tecnologías | Next.js · Angular · Python · Starlette · PostgreSQL · scikit-learn |
+| Despliegue | Docker · Railway |
+
+<div align="center">
+
+[⌂ Abrir repositorio y documentación](https://github.com/luiangelsb26/librer-a-bazar-humbertito)
+
+</div>
+
+## 🧰 Stack
+
+<div align="center">
+
+| PROGRAMACIÓN | DESARROLLO WEB | BASES DE DATOS | PLATAFORMAS |
+|:---:|:---:|:---:|:---:|
+| Python · Java · C# · HTML | Next.js · Angular | SQL · PostgreSQL · SQLite | GitHub · Supabase · Railway |
+
+</div>
+
+**Otras herramientas:** Word · Excel · PowerPoint  
+**Fortalezas:** comunicación clara · trabajo en equipo · análisis de procesos · resolución de problemas · aprendizaje continuo
+
+## 🎓 Formación
+
+**Ingeniería de Sistemas Computacionales** · Universidad Privada del Norte  
+2022–actualidad · 10.º ciclo · Miembro del tercio superior
+
+**Certificaciones**
+
+`2026` CCNA: Fundamentos de Conmutación, Enrutamiento y Redes Inalámbricas · `2025` Linux Essentials · CCNA: Introducción a las redes · Java Programming - English · Scrum Fundamentals Certified · `2024` Get Connected
+
+## 📬 Contacto
+
+📍 Lima, Perú · disponible para oportunidades presenciales o remotas
+
+<div align="center">
+
+[LinkedIn](https://www.linkedin.com/in/salinasbardalesluisangel/)　·　[Correo](mailto:luiangelsb.26@gmail.com)　·　[GitHub](https://github.com/luiangelsb26)
+
+**Análisis · Soluciones · Resultados**
+
+</div>
