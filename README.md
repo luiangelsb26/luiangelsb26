@@ -55,6 +55,34 @@ Sistema de gestión comercial para centralizar productos, inventario, compras y 
 
 </div>
 
+## `🚲 De aquí pa’ allá` · pedidos y entregas en bicicleta
+
+<div align="center">
+
+<a href="https://de-aqui-pa-alla.pages.dev/"><img src="https://de-aqui-pa-alla.pages.dev/publicidad-de-aqui-pa-alla.png" width="88%" alt="De aquí pa’ allá — compras y entregas locales en bicicleta" /></a>
+
+</div>
+
+Aplicación web full stack para coordinar encargos pequeños con puntos de recojo y entrega definidos. La experiencia guía al cliente desde la solicitud hasta el mensaje de WhatsApp y registra cada pedido para su seguimiento privado.
+
+| ÁREA | ESPECIFICACIÓN |
+|:---|:---|
+| Frontend | Angular standalone, TypeScript y CSS responsive |
+| Formulario | Tres pasos, celular de 9 dígitos, enlaces obligatorios de Google Maps para ambos puntos, tamaño, peso, fecha, instrucciones y consentimiento |
+| Backend | Cloudflare Pages Functions; validación de entrada y API HTTP para pedidos |
+| Persistencia | Cloudflare D1 / SQLite; solicitudes con identificador, ruta, datos de contacto, estado y marcas de tiempo |
+| Panel | Inicio de sesión privado, lista y filtro por estado, detalle del pedido, enlaces a Maps y seguimiento de cambios |
+| Seguridad | Cookie `HttpOnly` y `SameSite=Strict`; sesión firmada con HMAC-SHA-256 y secretos guardados en Cloudflare |
+| Operación | Estados: recibido, cotizado, aprobado, en camino, entregado y cancelado |
+
+**Flujo:** el cliente completa el formulario → la API valida la solicitud → D1 registra el pedido → se prepara el resumen para WhatsApp → el operador gestiona el estado desde `/admin`.
+
+<div align="center">
+
+[↗ ABRIR DEMO](https://de-aqui-pa-alla.pages.dev/)　·　[▣ VER REPOSITORIO](https://github.com/luiangelsb26/de-aqui-pa-alla-fullstack)　·　[⌘ CASO TÉCNICO COMPLETO](https://github.com/luiangelsb26/de-aqui-pa-alla-fullstack/blob/main/PORTAFOLIO.md)
+
+</div>
+
 ## `⌘ stack.yml`
 
 <table>
